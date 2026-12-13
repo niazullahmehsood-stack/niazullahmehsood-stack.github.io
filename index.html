@@ -1,0 +1,1258 @@
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIAZ ULLAH | نیاز اللہ — Official Portfolio, Services & Digital Ventures (niazullah.com)</title>
+    <meta name="description" content="Official executive portfolio of Niaz Ullah (نیاز اللہ) — Logistics Operations Coordinator at Six Flags Qiddiya City, Saudi Arabia & Digital App/Game Creator.">
+    <link rel="canonical" href="https://niazullah.com/">
+
+    <!-- Open Graph / Social Branding -->
+    <meta property="og:title" content="NIAZ ULLAH | نیاز اللہ — Official Portfolio & Services">
+    <meta property="og:description" content="Mega-Project Logistics Operations in Saudi Arabia & Custom Web Apps, PWAs, and Mobile Games.">
+    <meta property="og:url" content="https://niazullah.com">
+    <meta property="og:type" content="website">
+
+    <!-- =========================================================================
+         GOOGLE ADSENSE SETUP GUIDE (AFTER APPROVAL):
+         1. Replace 'ca-pub-XXXXXXXXXXXXXXXX' below with your Publisher ID.
+         2. Create an 'ads.txt' file in your GitHub root with:
+            google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+         ========================================================================= -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Cinzel, Cairo & Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cinzel:wght@600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Cairo', 'sans-serif'],
+                        display: ['Cinzel', 'Plus Jakarta Sans', 'serif'],
+                        urdu: ['Noto Nastaliq Urdu', 'Cairo', 'serif'],
+                    },
+                    colors: {
+                        obsidian: '#03060e',
+                        navy: {
+                            950: '#050a18',
+                            900: '#09132b',
+                            800: '#102042',
+                            700: '#193060',
+                        },
+                        gold: {
+                            200: '#fef08a',
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Royal 24K Gold & Deep Obsidian Navy Theme */
+        :root {
+            --gold-gradient: linear-gradient(135deg, #fef08a 0%, #eab308 45%, #b45309 100%);
+        }
+
+        body {
+            background-color: #03060e;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        .gold-foil-text {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-btn {
+            background: linear-gradient(135deg, #facc15 0%, #eab308 55%, #ca8a04 100%);
+            color: #03060e;
+            box-shadow: 0 10px 30px -8px rgba(234, 179, 8, 0.45);
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .gold-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 38px -6px rgba(250, 204, 21, 0.6);
+            filter: brightness(1.06);
+        }
+
+        .glass-luxury {
+            background: linear-gradient(160deg, rgba(16, 32, 66, 0.58) 0%, rgba(5, 10, 24, 0.85) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(250, 204, 21, 0.16);
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+        }
+
+        .glass-luxury:hover {
+            border-color: rgba(250, 204, 21, 0.45);
+            box-shadow: 0 20px 45px -15px rgba(234, 179, 8, 0.2);
+        }
+
+        .adsense-slot {
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(16, 32, 66, 0.35),
+                rgba(16, 32, 66, 0.35) 12px,
+                rgba(5, 10, 24, 0.55) 12px,
+                rgba(5, 10, 24, 0.55) 24px
+            );
+            border: 1px dashed rgba(250, 204, 21, 0.28);
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Urdu RTL Typography */
+        html[dir="rtl"] .urdu-flow {
+            font-family: 'Noto Nastaliq Urdu', 'Cairo', serif;
+            line-height: 2.25;
+        }
+        html[dir="rtl"] .urdu-heading {
+            font-family: 'Noto Nastaliq Urdu', 'Cairo', serif;
+            line-height: 1.85;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #03060e; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #eab308; }
+    </style>
+</head>
+<body class="antialiased selection:bg-yellow-400 selection:text-obsidian">
+
+    <!-- Ambient Gold Particle Canvas -->
+    <canvas id="goldCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-60"></canvas>
+
+    <!-- Sticky Executive Header -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/85 backdrop-blur-xl border-b border-yellow-500/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Monogram -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-yellow-300 via-yellow-500 to-amber-700 p-[1px] shadow-lg shadow-yellow-500/20 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-obsidian rounded-2xl flex items-center justify-center">
+                            <span class="font-display font-extrabold text-lg gold-foil-text tracking-wider">NU</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="font-display font-bold text-base sm:text-lg tracking-[0.14em] text-white leading-none">NIAZ ULLAH</div>
+                        <div class="text-[11px] font-medium tracking-[0.16em] text-yellow-400/90 mt-1">niazullah.com</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+                    <a href="#vision" class="hover:text-yellow-400 transition-colors" data-i18n="navVision">About & Vision</a>
+                    <a href="#ventures" class="hover:text-yellow-400 transition-colors" data-i18n="navVentures">Apps & Games</a>
+                    <a href="#services" class="hover:text-yellow-400 transition-colors text-yellow-300 font-semibold" data-i18n="navServices">Hire Me / Services</a>
+                    <a href="#insights" class="hover:text-yellow-400 transition-colors" data-i18n="navInsights">Insights</a>
+                    <a href="#contact" class="hover:text-yellow-400 transition-colors" data-i18n="navContact">Contact</a>
+                    <button onclick="openPrivacyModal()" class="hover:text-yellow-400 transition-colors" data-i18n="navPrivacy">Privacy Policy</button>
+                </nav>
+
+                <!-- Right Controls: Language Toggle + WhatsApp -->
+                <div class="flex items-center gap-2.5">
+                    <button id="langToggleBtn" onclick="toggleLanguageManual()" class="px-3.5 py-2 rounded-xl border border-yellow-500/40 bg-yellow-500/10 hover:bg-yellow-500/20 text-yellow-300 text-xs font-bold tracking-wide transition-all flex items-center gap-2" title="Switch Language / زبان تبدیل کریں">
+                        <svg class="w-4 h-4 text-yellow-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z"/><path stroke-linecap="round" stroke-linejoin="round" d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 000 18M12.5 3a17 17 0 010 18"/></svg>
+                        <span id="langToggleText">اردو</span>
+                    </button>
+
+                    <a href="https://wa.me/923413311144" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/40 text-emerald-300 text-xs font-bold transition-all">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        <span data-i18n="navWhatsapp">WhatsApp</span>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileDrawer()" class="lg:hidden p-2.5 rounded-xl bg-navy-900 border border-white/10 text-slate-200 hover:text-yellow-400" aria-label="Menu">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobileDrawer" class="hidden lg:hidden bg-navy-950/95 backdrop-blur-2xl border-b border-yellow-500/20 px-5 pt-3 pb-6 space-y-2">
+            <a href="#vision" onclick="toggleMobileDrawer()" class="block py-2.5 px-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-yellow-400 text-sm font-medium" data-i18n="navVision">About & Vision</a>
+            <a href="#ventures" onclick="toggleMobileDrawer()" class="block py-2.5 px-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-yellow-400 text-sm font-medium" data-i18n="navVentures">Apps & Games</a>
+            <a href="#services" onclick="toggleMobileDrawer()" class="block py-2.5 px-3 rounded-xl text-yellow-300 hover:bg-white/5 text-sm font-semibold" data-i18n="navServices">Hire Me / Services</a>
+            <a href="#insights" onclick="toggleMobileDrawer()" class="block py-2.5 px-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-yellow-400 text-sm font-medium" data-i18n="navInsights">Insights</a>
+            <a href="#contact" onclick="toggleMobileDrawer()" class="block py-2.5 px-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-yellow-400 text-sm font-medium" data-i18n="navContact">Contact</a>
+            <button onclick="toggleMobileDrawer(); openPrivacyModal();" class="w-full text-start py-2.5 px-3 rounded-xl text-yellow-400 hover:bg-white/5 text-sm font-semibold" data-i18n="navPrivacy">Privacy Policy</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative z-10 pt-32 pb-16 lg:pt-44 lg:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center">
+                <!-- Domain & Location Badge -->
+                <div class="inline-flex flex-wrap items-center justify-center gap-2.5 px-4 py-2 rounded-full glass-luxury mb-7">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span class="text-xs sm:text-sm font-semibold text-yellow-300 tracking-wide">https://niazullah.com</span>
+                    <span class="text-slate-600">•</span>
+                    <span class="text-xs text-slate-300" data-i18n="heroLocation">Riyadh, Kingdom of Saudi Arabia</span>
+                </div>
+
+                <!-- Monumental Brand Title -->
+                <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white mb-3">
+                    NIAZ <span class="gold-foil-text">ULLAH</span>
+                </h1>
+                <div class="font-urdu text-3xl sm:text-4xl text-yellow-400 mb-6" dir="rtl">
+                    نیاز اللہ
+                </div>
+
+                <!-- Executive Role Subtitle -->
+                <p class="text-lg sm:text-2xl font-bold text-slate-100 mb-5 urdu-heading" data-i18n="heroRole">
+                    Tech-Savvy Logistics Coordinator at Six Flags Qiddiya City • Digital App & Game Creator
+                </p>
+
+                <!-- Executive Summary -->
+                <p class="text-base sm:text-lg text-slate-300/90 max-w-2xl mx-auto leading-relaxed mb-9 urdu-flow" data-i18n="heroSubtitle">
+                    Leading high-precision workforce fleet operations in Saudi Arabia while engineering custom websites, Progressive Web Apps (PWAs), and mobile games for businesses worldwide.
+                </p>
+
+                <!-- Primary Call to Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-2xl gold-btn font-bold text-sm sm:text-base flex items-center justify-center gap-2.5">
+                        <span data-i18n="ctaHire">Order Website / App</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                    </a>
+
+                    <a href="#ventures" class="w-full sm:w-auto px-7 py-4 rounded-2xl glass-luxury hover:bg-navy-800/70 text-white font-semibold text-sm sm:text-base flex items-center justify-center gap-2.5">
+                        <span data-i18n="ctaVentures">Explore Live Apps</span>
+                    </a>
+
+                    <a href="https://wa.me/923413311144" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/40 text-emerald-300 font-semibold text-sm sm:text-base flex items-center justify-center gap-2.5">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        <span dir="ltr">0092 341 3311144</span>
+                    </a>
+                </div>
+
+                <!-- Social Media Buttons Row (LinkedIn, Facebook, TikTok, Instagram) -->
+                <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-slate-400 me-1" data-i18n="followOfficial">Official Socials:</span>
+
+                    <a href="https://www.linkedin.com/in/niaz-ullah" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl glass-luxury hover:border-sky-400/50 text-slate-200 hover:text-sky-300 text-xs font-semibold">
+                        <svg class="w-4 h-4 fill-current text-sky-400" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1AkgY6vHUQ/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl glass-luxury hover:border-blue-400/50 text-slate-200 hover:text-blue-400 text-xs font-semibold">
+                        <svg class="w-4 h-4 fill-current text-blue-400" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                        <span>Facebook</span>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@niazajnabi" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl glass-luxury hover:border-pink-400/50 text-slate-200 hover:text-pink-300 text-xs font-semibold">
+                        <svg class="w-4 h-4 fill-current text-pink-400" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                        <span>TikTok <span class="text-pink-300/90 font-mono" dir="ltr">@niazajnabi</span></span>
+                    </a>
+
+                    <a href="https://www.instagram.com/n1azajnabi" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl glass-luxury hover:border-amber-400/50 text-slate-200 hover:text-amber-300 text-xs font-semibold">
+                        <svg class="w-4 h-4 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        <span>Instagram <span class="text-amber-300/90 font-mono" dir="ltr">@n1azajnabi</span></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google AdSense Ready Slot #1 (Top Leaderboard) -->
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+        <div class="adsense-slot rounded-2xl p-4 text-center">
+            <div class="text-[10px] uppercase tracking-[0.2em] text-slate-500 mb-1">Advertisement • Google AdSense Ready (Top Banner)</div>
+            <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit code here after approval -->
+            <div class="text-xs text-slate-400/80 py-2">
+                Ad Space Reserved for <span class="text-yellow-400/90 font-mono">ca-pub-XXXXXXXXXXXXXXXX</span> — niazullah.com
+            </div>
+        </div>
+    </div>
+
+    <!-- About & Vision Section -->
+    <section id="vision" class="relative z-10 py-16 lg:py-24 bg-navy-950/70 border-y border-yellow-500/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 text-yellow-400 font-bold text-xs uppercase tracking-[0.22em]">
+                        <span class="w-8 h-[2px] bg-yellow-400"></span>
+                        <span data-i18n="visionLabel">Executive Identity & Vision</span>
+                    </div>
+                    <h2 class="font-bold text-3xl sm:text-4xl text-white leading-tight urdu-heading" data-i18n="visionTitle">
+                        Field Leadership at Qiddiya. Digital Innovation Globally.
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed text-base sm:text-lg urdu-flow" data-i18n="visionP1">
+                        Based in Riyadh, Saudi Arabia, Niaz Ullah (Niaz Mehsood) serves in workforce transportation and logistics coordination at Six Flags Qiddiya City while building modern digital solutions.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed text-base urdu-flow" data-i18n="visionP2">
+                        By uniting real-world operational discipline with full-stack web engineering, Niaz creates scalable Progressive Web Apps (PWAs), fleet tools, and mobile games designed for Saudi Arabia, Pakistan, and global users.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-6 grid sm:grid-cols-2 gap-5">
+                    <div class="glass-luxury p-6 rounded-3xl">
+                        <div class="text-yellow-400 font-display font-bold text-xl mb-2">Six Flags Qiddiya</div>
+                        <p class="text-slate-300 text-sm leading-relaxed urdu-flow" data-i18n="pillar1Desc">Mega-project fleet coordination, shift safety, and reliable transport operations in Riyadh, KSA.</p>
+                    </div>
+                    <div class="glass-luxury p-6 rounded-3xl">
+                        <div class="text-sky-400 font-display font-bold text-xl mb-2">Web & PWA Apps</div>
+                        <p class="text-slate-300 text-sm leading-relaxed urdu-flow" data-i18n="pillar2Desc">Fast, mobile-first websites and installable Google Play ready Progressive Web Apps.</p>
+                    </div>
+                    <div class="glass-luxury p-6 rounded-3xl">
+                        <div class="text-emerald-400 font-display font-bold text-xl mb-2">KSA E-Commerce</div>
+                        <p class="text-slate-300 text-sm leading-relaxed urdu-flow" data-i18n="pillar3Desc">Localized Saudi coupon hubs and affiliate platforms optimized for high conversion.</p>
+                    </div>
+                    <div class="glass-luxury p-6 rounded-3xl">
+                        <div class="text-purple-400 font-display font-bold text-xl mb-2">Mobile Gaming</div>
+                        <p class="text-slate-300 text-sm leading-relaxed urdu-flow" data-i18n="pillar4Desc">Engaging VIP strategy & merge games crafted for MENA and international players.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Ventures Showcase -->
+    <section id="ventures" class="relative z-10 py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 text-yellow-400 font-bold text-xs uppercase tracking-[0.22em] mb-3">
+                    <span class="w-6 h-[2px] bg-yellow-400"></span>
+                    <span data-i18n="venturesLabel">Live Apps & Games</span>
+                    <span class="w-6 h-[2px] bg-yellow-400"></span>
+                </div>
+                <h2 class="font-bold text-3xl sm:text-5xl text-white mb-4 urdu-heading" data-i18n="venturesTitle">
+                    Flagship Digital Ventures
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg urdu-flow" data-i18n="venturesSub">
+                    Explore live applications and interactive games built and deployed by Niaz Ullah.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Smart Transporter -->
+                <article class="glass-luxury rounded-3xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-navy-800 via-slate-900 to-obsidian p-6 border-b border-yellow-500/15 flex flex-col justify-between">
+                            <span class="self-start px-3 py-1 rounded-full bg-yellow-500/15 border border-yellow-400/35 text-yellow-300 text-xs font-bold">Fleet & Logistics SaaS</span>
+                            <div>
+                                <div class="text-[11px] uppercase tracking-widest text-slate-400">Transport Operations</div>
+                                <h3 class="font-bold text-2xl text-white mt-0.5">Smart Transporter</h3>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-300 text-sm leading-relaxed mb-4 urdu-flow" data-i18n="proj1Desc">
+                                Multilingual fleet & shift logistics web application with driver trip tracking, route logs, and real-time operational tools.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="https://niazullahmehsood-stack.github.io/smart-transporter/" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2">
+                            <span data-i18n="btnLaunch">Launch Live App</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: KSA Deals & Coupons -->
+                <article class="glass-luxury rounded-3xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-emerald-950 via-navy-900 to-obsidian p-6 border-b border-yellow-500/15 flex flex-col justify-between">
+                            <span class="self-start px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 text-xs font-bold">PWA • Play Store Ready</span>
+                            <div>
+                                <div class="text-[11px] uppercase tracking-widest text-slate-400">Saudi Commerce Hub</div>
+                                <h3 class="font-bold text-2xl text-white mt-0.5">KSA Deals & Coupons</h3>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-300 text-sm leading-relaxed mb-4 urdu-flow" data-i18n="proj2Desc">
+                                High-speed Progressive Web App (PWA) for Saudi shoppers featuring verified promo codes, one-tap copy, and native Android readiness.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="https://niazullahmehsood-stack.github.io/ksa-deals/" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2">
+                            <span data-i18n="btnLaunch">Launch Live App</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3: Kings of Merge -->
+                <article class="glass-luxury rounded-3xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-purple-950 via-navy-900 to-obsidian p-6 border-b border-yellow-500/15 flex flex-col justify-between">
+                            <span class="self-start px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/35 text-purple-300 text-xs font-bold">VIP Mobile Game</span>
+                            <div>
+                                <div class="text-[11px] uppercase tracking-widest text-slate-400">MENA Strategy & Casual</div>
+                                <h3 class="font-bold text-2xl text-white mt-0.5">Kings of Merge</h3>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-300 text-sm leading-relaxed mb-4 urdu-flow" data-i18n="proj3Desc">
+                                Royal-themed merge puzzle game crafted for the Arab gaming community with VIP tiers, synthesized audio, and smooth mobile touch play.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="https://niazullahmehsood-stack.github.io/kings-of-merge/" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2">
+                            <span data-i18n="btnPlay">Play Live Game</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monetization Section: Services & Hire Me Packages -->
+    <section id="services" class="relative z-10 py-20 lg:py-28 bg-navy-950/80 border-y border-yellow-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 text-yellow-400 font-bold text-xs uppercase tracking-[0.22em] mb-3">
+                    <span class="w-6 h-[2px] bg-yellow-400"></span>
+                    <span data-i18n="srvLabel">Commercial Services & Solutions</span>
+                    <span class="w-6 h-[2px] bg-yellow-400"></span>
+                </div>
+                <h2 class="font-bold text-3xl sm:text-5xl text-white mb-4 urdu-heading" data-i18n="srvTitle">
+                    Build Your Website or App With Niaz Ullah
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg urdu-flow" data-i18n="srvSub">
+                    Professional, fast-loading websites, Android-ready PWAs, and fleet management systems for businesses in Saudi Arabia, Pakistan, and worldwide.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service Card 1: Business Website Design -->
+                <div class="glass-luxury rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-full bg-yellow-400/15 text-yellow-300 text-xs font-bold" data-i18n="srvBadge1">Starter Business</span>
+                            <span class="font-display font-extrabold text-xl gold-foil-text" dir="ltr">500+ SAR</span>
+                        </div>
+                        <h3 class="font-bold text-2xl text-white mb-3 urdu-heading" data-i18n="srv1Title">Business Website Design</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6 urdu-flow" data-i18n="srv1Desc">
+                            Modern, responsive personal or company website with custom domain setup, WhatsApp integration, and bilingual English/Urdu/Arabic support.
+                        </p>
+                        <ul class="space-y-2.5 text-xs text-slate-300 mb-8 urdu-flow">
+                            <li class="flex items-center gap-2"><span class="text-yellow-400">✔</span> <span data-i18n="srv1F1">Mobile & Desktop Responsive Luxury UI</span></li>
+                            <li class="flex items-center gap-2"><span class="text-yellow-400">✔</span> <span data-i18n="srv1F2">Direct WhatsApp & Social Media Links</span></li>
+                            <li class="flex items-center gap-2"><span class="text-yellow-400">✔</span> <span data-i18n="srv1F3">Free Cloud Hosting & SSL Setup</span></li>
+                        </ul>
+                    </div>
+                    <button onclick="orderServiceWhatsApp('Business Website Design')" class="w-full py-3.5 px-5 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2">
+                        <span data-i18n="srvOrderBtn">Order on WhatsApp</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service Card 2: Mobile App & PWA Development (Featured) -->
+                <div class="glass-luxury rounded-3xl p-7 sm:p-8 border-2 border-yellow-400/60 shadow-2xl shadow-yellow-500/10 flex flex-col justify-between relative">
+                    <div class="absolute -top-3.5 inset-x-0 flex justify-center">
+                        <span class="px-4 py-1 rounded-full gold-btn text-[11px] font-extrabold uppercase tracking-wider" data-i18n="srvPopular">Most Popular</span>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-5 pt-2">
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold" data-i18n="srvBadge2">Android & Web</span>
+                            <span class="font-display font-extrabold text-xl gold-foil-text" dir="ltr">1,200+ SAR</span>
+                        </div>
+                        <h3 class="font-bold text-2xl text-white mb-3 urdu-heading" data-i18n="srv2Title">Mobile App & PWA Development</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6 urdu-flow" data-i18n="srv2Desc">
+                            Installable Progressive Web App (PWA) or casual game ready for Google Play Store with offline caching, AdSense/AdMob readiness, and Privacy Policy.
+                        </p>
+                        <ul class="space-y-2.5 text-xs text-slate-300 mb-8 urdu-flow">
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✔</span> <span data-i18n="srv2F1">Google Play Store (TWA / APK) Ready</span></li>
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✔</span> <span data-i18n="srv2F2">Affiliate Store, Coupon Hub, or Custom Game</span></li>
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✔</span> <span data-i18n="srv2F3">AdSense / Monetization & Policy Included</span></li>
+                        </ul>
+                    </div>
+                    <button onclick="orderServiceWhatsApp('Mobile App & PWA Development')" class="w-full py-3.5 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/25 transition-all">
+                        <span data-i18n="srvOrderBtn">Order on WhatsApp</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service Card 3: Fleet & Logistics Web Systems -->
+                <div class="glass-luxury rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 text-xs font-bold" data-i18n="srvBadge3">Enterprise</span>
+                            <span class="font-display font-extrabold text-xl gold-foil-text" dir="ltr">2,000+ SAR</span>
+                        </div>
+                        <h3 class="font-bold text-2xl text-white mb-3 urdu-heading" data-i18n="srv3Title">Fleet & Logistics Web Systems</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6 urdu-flow" data-i18n="srv3Desc">
+                            Tailored transport & shift management dashboards for Saudi contractors, bus fleets, and logistics teams—built from real field experience.
+                        </p>
+                        <ul class="space-y-2.5 text-xs text-slate-300 mb-8 urdu-flow">
+                            <li class="flex items-center gap-2"><span class="text-sky-400">✔</span> <span data-i18n="srv3F1">Driver Shift Logs & Vehicle Tracking</span></li>
+                            <li class="flex items-center gap-2"><span class="text-sky-400">✔</span> <span data-i18n="srv3F2">Multilingual Dashboard (EN / AR / UR)</span></li>
+                            <li class="flex items-center gap-2"><span class="text-sky-400">✔</span> <span data-i18n="srv3F3">Exportable Reports & Dedicated Support</span></li>
+                        </ul>
+                    </div>
+                    <button onclick="orderServiceWhatsApp('Fleet & Logistics Web System')" class="w-full py-3.5 px-5 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2">
+                        <span data-i18n="srvOrderBtn">Order on WhatsApp</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech & Logistics Insights (AdSense-Approved Editorial Content Section) -->
+    <section id="insights" class="relative z-10 py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 text-yellow-400 font-bold text-xs uppercase tracking-[0.22em] mb-3">
+                    <span class="w-6 h-[2px] bg-yellow-400"></span>
+                    <span data-i18n="blogLabel">Knowledge & Industry Articles</span>
+                    <span class="w-6 h-[2px] bg-yellow-400"></span>
+                </div>
+                <h2 class="font-bold text-3xl sm:text-4xl text-white mb-3 urdu-heading" data-i18n="blogTitle">
+                    Tech & Logistics Insights
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base urdu-flow" data-i18n="blogSub">
+                    Original articles on Saudi mega-project logistics, Progressive Web Apps, and digital entrepreneurship.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-7">
+                <!-- Article 1 -->
+                <article class="glass-luxury rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">KSA Giga-Projects</span>
+                        <h3 class="font-bold text-xl text-white mt-2 mb-3 urdu-heading" data-i18n="art1Title">
+                            Modernizing Workforce Transportation in Saudi Mega-Projects
+                        </h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5 urdu-flow" data-i18n="art1Excerpt">
+                            How structured shift scheduling, GPS verification, and digital driver logs improve safety and punctuality across large sites like Qiddiya.
+                        </p>
+                    </div>
+                    <button onclick="openArticleModal(1)" class="self-start text-yellow-300 hover:text-yellow-200 font-bold text-sm inline-flex items-center gap-1.5">
+                        <span data-i18n="readArticle">Read Full Article</span>
+                        <span>→</span>
+                    </button>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="glass-luxury rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Web & Mobile Tech</span>
+                        <h3 class="font-bold text-xl text-white mt-2 mb-3 urdu-heading" data-i18n="art2Title">
+                            Why Progressive Web Apps (PWAs) Are the Future for Small Businesses
+                        </h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5 urdu-flow" data-i18n="art2Excerpt">
+                            Discover how a single lightweight PWA delivers app-like speed, offline access, and Google Play publishing at a fraction of traditional costs.
+                        </p>
+                    </div>
+                    <button onclick="openArticleModal(2)" class="self-start text-emerald-300 hover:text-emerald-200 font-bold text-sm inline-flex items-center gap-1.5">
+                        <span data-i18n="readArticle">Read Full Article</span>
+                        <span>→</span>
+                    </button>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="glass-luxury rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-sky-400 uppercase tracking-wider">Digital Growth</span>
+                        <h3 class="font-bold text-xl text-white mt-2 mb-3 urdu-heading" data-i18n="art3Title">
+                            Building a Personal Tech Brand While Working Full-Time Abroad
+                        </h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5 urdu-flow" data-i18n="art3Excerpt">
+                            Practical lessons on consistency, learning software development after duty hours, and launching real digital products from Saudi Arabia.
+                        </p>
+                    </div>
+                    <button onclick="openArticleModal(3)" class="self-start text-sky-300 hover:text-sky-200 font-bold text-sm inline-flex items-center gap-1.5">
+                        <span data-i18n="readArticle">Read Full Article</span>
+                        <span>→</span>
+                    </button>
+                </article>
+            </div>
+
+            <!-- Google AdSense Ready Slot #2 (In-Content Multiplex / Rectangle) -->
+            <div class="mt-14 adsense-slot rounded-2xl p-5 text-center">
+                <div class="text-[10px] uppercase tracking-[0.2em] text-slate-500 mb-1">Advertisement • Google AdSense Ready (In-Article Slot)</div>
+                <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit code here after approval -->
+                <div class="text-xs text-slate-400/80 py-3">
+                    In-Feed / Display Ad Slot (<span class="text-yellow-400/90 font-mono">ca-pub-XXXXXXXXXXXXXXXX</span>) — Optimized for High RPM
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact, Social Channels & Direct WhatsApp Hub -->
+    <section id="contact" class="relative z-10 py-20 lg:py-24 bg-navy-950/70 border-t border-yellow-500/15">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="glass-luxury rounded-3xl p-7 sm:p-12 border border-yellow-400/25">
+                <div class="grid lg:grid-cols-12 gap-10 items-start">
+                    <!-- Left Direct Channels -->
+                    <div class="lg:col-span-6 space-y-5">
+                        <span class="inline-block px-3.5 py-1.5 rounded-full bg-yellow-400/15 border border-yellow-400/35 text-yellow-300 text-xs font-bold uppercase tracking-wider" data-i18n="contactBadge">
+                            Direct Executive Contact
+                        </span>
+                        <h2 class="font-bold text-3xl sm:text-4xl text-white leading-tight urdu-heading" data-i18n="contactTitle">
+                            Connect via WhatsApp, Email, or Social Media
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed urdu-flow" data-i18n="contactDesc">
+                            Have a website/app project, logistics opportunity, or business inquiry? Message directly on WhatsApp at 00923413311144 or send an email below.
+                        </p>
+
+                        <!-- Priority WhatsApp Card -->
+                        <a href="https://wa.me/923413311144" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-2xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/40 transition-all group">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-500 text-obsidian flex items-center justify-center shrink-0 shadow-lg shadow-emerald-500/30">
+                                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-white font-bold text-base group-hover:text-emerald-300 transition-colors" data-i18n="waCardTitle">WhatsApp Direct Line</div>
+                                <div class="text-sm font-mono text-emerald-300 font-semibold" dir="ltr">00923413311144 (+92 341 3311144)</div>
+                            </div>
+                        </a>
+
+                        <!-- Social Media 4-Card Grid -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                            <a href="https://www.linkedin.com/in/niaz-ullah" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3 rounded-2xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-400/25 text-center">
+                                <svg class="w-5 h-5 fill-current text-sky-400 mb-1" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                                <span class="text-xs font-bold text-white">LinkedIn</span>
+                            </a>
+                            <a href="https://www.facebook.com/share/1AkgY6vHUQ/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3 rounded-2xl bg-blue-500/10 hover:bg-blue-500/20 border border-blue-400/25 text-center">
+                                <svg class="w-5 h-5 fill-current text-blue-400 mb-1" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                                <span class="text-xs font-bold text-white">Facebook</span>
+                            </a>
+                            <a href="https://www.tiktok.com/@niazajnabi" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3 rounded-2xl bg-pink-500/10 hover:bg-pink-500/20 border border-pink-400/25 text-center">
+                                <svg class="w-5 h-5 fill-current text-pink-400 mb-1" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                                <span class="text-xs font-bold text-white">TikTok</span>
+                            </a>
+                            <a href="https://www.instagram.com/n1azajnabi" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center p-3 rounded-2xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-400/25 text-center">
+                                <svg class="w-5 h-5 fill-current text-amber-400 mb-1" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                                <span class="text-xs font-bold text-white">Instagram</span>
+                            </a>
+                        </div>
+
+                        <!-- Official Email Box with Copy Button -->
+                        <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-yellow-400/15 text-yellow-400 flex items-center justify-center shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                </div>
+                                <div>
+                                    <div class="text-white font-bold text-sm" dir="ltr">contact@niazullah.com</div>
+                                    <div class="text-[11px] text-slate-400">https://niazullah.com</div>
+                                </div>
+                            </div>
+                            <button onclick="copyOfficialEmail()" class="px-3 py-1.5 rounded-lg bg-yellow-400/15 hover:bg-yellow-400/25 text-yellow-300 text-xs font-bold transition-colors" data-i18n="copyEmailBtn">
+                                Copy Email
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Dispatch Form -->
+                    <div class="lg:col-span-6 bg-obsidian/90 p-6 sm:p-8 rounded-3xl border border-yellow-500/20">
+                        <h3 class="font-bold text-xl text-white mb-2 urdu-heading" data-i18n="formHeading">Send Instant Inquiry</h3>
+                        <p class="text-xs text-slate-400 mb-6 urdu-flow" data-i18n="formSub">Send directly via WhatsApp (00923413311144) or launch your Email app.</p>
+
+                        <form id="contactForm" class="space-y-4" onsubmit="event.preventDefault(); dispatchWhatsApp();">
+                            <div>
+                                <label for="visitorName" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lblName">Your Name</label>
+                                <input type="text" id="visitorName" required placeholder="e.g., Abdullah Al-Harbi" class="w-full px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-yellow-400">
+                            </div>
+
+                            <div>
+                                <label for="visitorSubject" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lblSubject">Subject / Service</label>
+                                <input type="text" id="visitorSubject" required placeholder="Website Design / Mobile App / Job Opportunity" class="w-full px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-yellow-400">
+                            </div>
+
+                            <div>
+                                <label for="visitorMessage" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lblMsg">Message</label>
+                                <textarea id="visitorMessage" rows="3" required placeholder="Tell me about your project or inquiry..." class="w-full px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-yellow-400"></textarea>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-3 pt-2">
+                                <button type="button" onclick="dispatchWhatsApp()" class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian font-bold text-sm flex items-center justify-center gap-2 transition-all">
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                    <span data-i18n="btnSendWa">Send via WhatsApp</span>
+                                </button>
+
+                                <button type="button" onclick="dispatchEmail()" class="w-full py-3.5 px-4 rounded-xl gold-btn font-bold text-sm flex items-center justify-center gap-2">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                    <span data-i18n="btnSendEmail">Send via Email</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <div id="formNotice" class="hidden mt-4 p-3.5 rounded-xl bg-yellow-400/10 border border-yellow-400/30 text-yellow-200 text-xs text-center urdu-flow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Socials, Privacy Policy & Bilingual Copyright -->
+    <footer class="relative z-10 border-t border-yellow-500/20 bg-obsidian pt-12 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 pb-8 border-b border-white/10">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-yellow-300 via-yellow-500 to-amber-700 p-[1px]">
+                        <div class="w-full h-full bg-obsidian rounded-xl flex items-center justify-center">
+                            <span class="font-display font-extrabold text-sm gold-foil-text">NU</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="font-display font-bold text-base tracking-[0.16em] text-white">NIAZ ULLAH <span class="font-urdu text-yellow-400 text-sm ms-1">نیاز اللہ</span></div>
+                        <a href="https://niazullah.com" class="text-xs text-yellow-400/90 hover:underline">https://niazullah.com</a>
+                    </div>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="flex flex-wrap items-center justify-center gap-3">
+                    <a href="https://www.linkedin.com/in/niaz-ullah" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded-xl glass-luxury hover:border-sky-400/50 text-sky-400 flex items-center justify-center" title="LinkedIn">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/share/1AkgY6vHUQ/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-xl glass-luxury hover:border-blue-400/50 text-blue-400 flex items-center justify-center" title="Facebook">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@niazajnabi" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="px-3.5 h-10 rounded-xl glass-luxury hover:border-pink-400/50 text-pink-400 flex items-center justify-center gap-1.5" title="TikTok @niazajnabi">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                        <span class="text-xs font-mono text-pink-300" dir="ltr">@niazajnabi</span>
+                    </a>
+                    <a href="https://www.instagram.com/n1azajnabi" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="px-3.5 h-10 rounded-xl glass-luxury hover:border-amber-400/50 text-amber-400 flex items-center justify-center gap-1.5" title="Instagram @n1azajnabi">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        <span class="text-xs font-mono text-amber-300" dir="ltr">@n1azajnabi</span>
+                    </a>
+                    <a href="https://wa.me/923413311144" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-xl glass-luxury hover:border-emerald-400/50 text-emerald-400 flex items-center justify-center" title="WhatsApp 00923413311144">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                    </a>
+                </div>
+
+                <!-- Privacy & Links -->
+                <div class="flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400">
+                    <a href="#privacy" onclick="event.preventDefault(); openPrivacyModal();" class="text-yellow-300 hover:text-yellow-200 font-semibold underline underline-offset-4" data-i18n="footerPrivacy">
+                        Privacy Policy
+                    </a>
+                    <a href="https://github.com/niazullahmehsood-stack" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">GitHub</a>
+                    <a href="https://wa.me/923413311144" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors" dir="ltr">00923413311144</a>
+                </div>
+            </div>
+
+            <!-- Bilingual Copyright Bar -->
+            <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-start">
+                <p class="text-xs sm:text-sm font-medium text-slate-300" data-i18n="copyrightText">
+                    © 2026 Niaz Ullah (niazullah.com). All Rights Reserved.
+                </p>
+                <p class="text-xs text-yellow-400/80 tracking-wide">
+                    Riyadh, Kingdom of Saudi Arabia • Pakistan
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923413311144" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp 00923413311144" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian flex items-center justify-center shadow-2xl shadow-emerald-500/40 hover:scale-110 transition-transform">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    </a>
+
+    <!-- Article Reader Modal (Bilingual EN / UR) -->
+    <div id="articleModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/90 backdrop-blur-xl">
+        <div class="glass-luxury max-w-2xl w-full max-h-[85vh] rounded-3xl border border-yellow-400/35 shadow-2xl flex flex-col overflow-hidden">
+            <div class="px-6 py-5 border-b border-white/10 flex items-center justify-between bg-navy-950/90">
+                <h3 id="articleModalTitle" class="font-bold text-lg sm:text-xl text-white urdu-heading">Article</h3>
+                <button onclick="closeArticleModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center" aria-label="Close">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div id="articleModalBody" class="p-6 sm:p-8 overflow-y-auto space-y-4 text-sm sm:text-base text-slate-300 leading-relaxed urdu-flow"></div>
+            <div class="px-6 py-4 border-t border-white/10 bg-navy-950/90 flex items-center justify-between">
+                <span class="text-xs text-slate-400">By Niaz Ullah • niazullah.com</span>
+                <button onclick="closeArticleModal()" class="px-5 py-2 rounded-xl gold-btn font-bold text-xs" data-i18n="closeBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google AdSense & Google Play Compliant Privacy Policy Modal (#privacy) -->
+    <div id="privacyModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/90 backdrop-blur-xl">
+        <div class="glass-luxury max-w-2xl w-full max-h-[85vh] rounded-3xl border border-yellow-400/35 shadow-2xl flex flex-col overflow-hidden">
+            <div class="px-6 py-5 border-b border-white/10 flex items-center justify-between bg-navy-950/90">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-yellow-400">https://niazullah.com/#privacy</span>
+                    <h3 class="font-bold text-xl text-white mt-0.5 urdu-heading" data-i18n="privTitle">Privacy Policy</h3>
+                </div>
+                <button onclick="closePrivacyModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center" aria-label="Close">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="p-6 sm:p-8 overflow-y-auto space-y-5 text-sm text-slate-300 leading-relaxed urdu-flow" id="privacyBody"></div>
+            <div class="px-6 py-4 border-t border-white/10 bg-navy-950/90 flex items-center justify-between">
+                <span class="text-xs text-slate-400">Effective Date: 2026 • Niaz Ullah</span>
+                <button onclick="closePrivacyModal()" class="px-6 py-2.5 rounded-xl gold-btn font-bold text-xs" data-i18n="privClose">I Understand</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript: System Auto-Language Detection, Bilingual Content, Service Orders, Articles & Privacy -->
+    <script>
+        const translations = {
+            en: {
+                navVision: "About & Vision",
+                navVentures: "Apps & Games",
+                navServices: "Hire Me / Services",
+                navInsights: "Insights",
+                navContact: "Contact",
+                navPrivacy: "Privacy Policy",
+                navWhatsapp: "WhatsApp",
+                heroLocation: "Riyadh, Kingdom of Saudi Arabia",
+                heroRole: "Tech-Savvy Logistics Coordinator at Six Flags Qiddiya City • Digital App & Game Creator",
+                heroSubtitle: "Leading high-precision workforce fleet operations in Saudi Arabia while engineering custom websites, Progressive Web Apps (PWAs), and mobile games for businesses worldwide.",
+                ctaHire: "Order Website / App",
+                ctaVentures: "Explore Live Apps",
+                followOfficial: "Official Socials:",
+                visionLabel: "Executive Identity & Vision",
+                visionTitle: "Field Leadership at Qiddiya. Digital Innovation Globally.",
+                visionP1: "Based in Riyadh, Saudi Arabia, Niaz Ullah (Niaz Mehsood) serves in workforce transportation and logistics coordination at Six Flags Qiddiya City while building modern digital solutions.",
+                visionP2: "By uniting real-world operational discipline with full-stack web engineering, Niaz creates scalable Progressive Web Apps (PWAs), fleet tools, and mobile games designed for Saudi Arabia, Pakistan, and global users.",
+                pillar1Desc: "Mega-project fleet coordination, shift safety, and reliable transport operations in Riyadh, KSA.",
+                pillar2Desc: "Fast, mobile-first websites and installable Google Play ready Progressive Web Apps.",
+                pillar3Desc: "Localized Saudi coupon hubs and affiliate platforms optimized for high conversion.",
+                pillar4Desc: "Engaging VIP strategy & merge games crafted for MENA and international players.",
+                venturesLabel: "Live Apps & Games",
+                venturesTitle: "Flagship Digital Ventures",
+                venturesSub: "Explore live applications and interactive games built and deployed by Niaz Ullah.",
+                proj1Desc: "Multilingual fleet & shift logistics web application with driver trip tracking, route logs, and real-time operational tools.",
+                proj2Desc: "High-speed Progressive Web App (PWA) for Saudi shoppers featuring verified promo codes, one-tap copy, and native Android readiness.",
+                proj3Desc: "Royal-themed merge puzzle game crafted for the Arab gaming community with VIP tiers, synthesized audio, and smooth mobile touch play.",
+                btnLaunch: "Launch Live App",
+                btnPlay: "Play Live Game",
+                srvLabel: "Commercial Services & Solutions",
+                srvTitle: "Build Your Website or App With Niaz Ullah",
+                srvSub: "Professional, fast-loading websites, Android-ready PWAs, and fleet management systems for businesses in Saudi Arabia, Pakistan, and worldwide.",
+                srvBadge1: "Starter Business",
+                srv1Title: "Business Website Design",
+                srv1Desc: "Modern, responsive personal or company website with custom domain setup, WhatsApp integration, and bilingual English/Urdu/Arabic support.",
+                srv1F1: "Mobile & Desktop Responsive Luxury UI",
+                srv1F2: "Direct WhatsApp & Social Media Links",
+                srv1F3: "Free Cloud Hosting & SSL Setup",
+                srvPopular: "Most Popular",
+                srvBadge2: "Android & Web",
+                srv2Title: "Mobile App & PWA Development",
+                srv2Desc: "Installable Progressive Web App (PWA) or casual game ready for Google Play Store with offline caching, AdSense/AdMob readiness, and Privacy Policy.",
+                srv2F1: "Google Play Store (TWA / APK) Ready",
+                srv2F2: "Affiliate Store, Coupon Hub, or Custom Game",
+                srv2F3: "AdSense / Monetization & Policy Included",
+                srvBadge3: "Enterprise",
+                srv3Title: "Fleet & Logistics Web Systems",
+                srv3Desc: "Tailored transport & shift management dashboards for Saudi contractors, bus fleets, and logistics teams—built from real field experience.",
+                srv3F1: "Driver Shift Logs & Vehicle Tracking",
+                srv3F2: "Multilingual Dashboard (EN / AR / UR)",
+                srv3F3: "Exportable Reports & Dedicated Support",
+                srvOrderBtn: "Order on WhatsApp",
+                blogLabel: "Knowledge & Industry Articles",
+                blogTitle: "Tech & Logistics Insights",
+                blogSub: "Original articles on Saudi mega-project logistics, Progressive Web Apps, and digital entrepreneurship.",
+                art1Title: "Modernizing Workforce Transportation in Saudi Mega-Projects",
+                art1Excerpt: "How structured shift scheduling, GPS verification, and digital driver logs improve safety and punctuality across large sites like Qiddiya.",
+                art2Title: "Why Progressive Web Apps (PWAs) Are the Future for Small Businesses",
+                art2Excerpt: "Discover how a single lightweight PWA delivers app-like speed, offline access, and Google Play publishing at a fraction of traditional costs.",
+                art3Title: "Building a Personal Tech Brand While Working Full-Time Abroad",
+                art3Excerpt: "Practical lessons on consistency, learning software development after duty hours, and launching real digital products from Saudi Arabia.",
+                readArticle: "Read Full Article",
+                closeBtn: "Close",
+                contactBadge: "Direct Executive Contact",
+                contactTitle: "Connect via WhatsApp, Email, or Social Media",
+                contactDesc: "Have a website/app project, logistics opportunity, or business inquiry? Message directly on WhatsApp at 00923413311144 or send an email below.",
+                waCardTitle: "WhatsApp Direct Line",
+                copyEmailBtn: "Copy Email",
+                formHeading: "Send Instant Inquiry",
+                formSub: "Send directly via WhatsApp (00923413311144) or launch your Email app.",
+                lblName: "Your Name",
+                lblSubject: "Subject / Service",
+                lblMsg: "Message",
+                btnSendWa: "Send via WhatsApp",
+                btnSendEmail: "Send via Email",
+                footerPrivacy: "Privacy Policy",
+                copyrightText: "© 2026 Niaz Ullah (niazullah.com). All Rights Reserved.",
+                privTitle: "Privacy Policy — niazullah.com",
+                privClose: "I Understand"
+            },
+            ur: {
+                navVision: "تعارف اور وژن",
+                navVentures: "ایپس اور گیمز",
+                navServices: "خدمات / آرڈر دیں",
+                navInsights: "مضامین",
+                navContact: "رابطہ کریں",
+                navPrivacy: "پرائیویسی پالیسی",
+                navWhatsapp: "واٹس ایپ",
+                heroLocation: "ریاض، مملکتِ سعودی عرب",
+                heroRole: "لاجسٹکس کوآرڈینیٹر (Six Flags Qiddiya City) • ڈیجیٹل ایپ اور گیم کریئیٹر",
+                heroSubtitle: "سعودی عرب کے میگا پروجیکٹس میں ٹرانسپورٹ آپریشنز کی قیادت کے ساتھ ساتھ دنیا بھر کے کاروباروں کے لیے جدید ویب سائٹس، پی ڈبلیو اے (PWAs) اور موبائل گیمز کی تیاری۔",
+                ctaHire: "ویب سائٹ یا ایپ بنوائیں",
+                ctaVentures: "لائیو ایپس دیکھیں",
+                followOfficial: "آفیشل سوشل میڈیا:",
+                visionLabel: "تعارف اور وژن",
+                visionTitle: "قدیہ (Qiddiya) میں عملی قیادت، اور ٹیکنالوجی میں عالمی جدت۔",
+                visionP1: "ریاض، سعودی عرب میں مقیم نیاز اللہ (نیاز محسود) سکس فلیگز قدیہ سٹی میں ورک فورس ٹرانسپورٹیشن اور لاجسٹکس کوآرڈینیشن کے فرائض سرانجام دینے کے ساتھ ساتھ جدید ڈیجیٹل پروڈکٹس بھی تیار کر رہے ہیں۔",
+                visionP2: "عملی فیلڈ تجربے اور سافٹ ویئر ڈویلپمنٹ کو یکجا کر کے نیاز اللہ ایسی ویب ایپس، فلیٹ سسٹمز اور موبائل گیمز بناتے ہیں جو سعودی عرب، پاکستان اور عالمی صارفین کے لیے بہترین ہیں۔",
+                pillar1Desc: "ریاض، سعودی عرب میں میگا پروجیکٹ فلیٹ کوآرڈینیشن، شفٹ سیفٹی اور بروقت ٹرانسپورٹ آپریشنز۔",
+                pillar2Desc: "تیز رفتار، موبائل فرینڈلی ویب سائٹس اور گوگل پلے اسٹور کے لیے تیار پروگریسو ویب ایپس (PWAs)۔",
+                pillar3Desc: "سعودی مارکیٹ کے لیے مقامی ڈیلز، کوپن پلیٹ فارمز اور افلی ایٹ ای کامرس سلوشنز۔",
+                pillar4Desc: "عرب اور عالمی کھلاڑیوں کے لیے دلچسپ VIP اسٹریٹجی اور مرج موبائل گیمز۔",
+                venturesLabel: "لائیو ایپس اور گیمز",
+                venturesTitle: "نمایاں ڈیجیٹل پروجیکٹس",
+                venturesSub: "نیاز اللہ کی تیار کردہ لائیو ایپلی کیشنز اور انٹرایکٹو گیمز۔",
+                proj1Desc: "فلیٹ اور شفٹ لاجسٹکس مینجمنٹ ویب ایپ، جس میں ملٹی لینگویج سپورٹ، ڈرائیور ٹرپ لاگز اور آپریشنل ٹولز شامل ہیں۔",
+                proj2Desc: "سعودی خریداروں کے لیے تیز رفتار پروگریسو ویب ایپ (PWA)، جس میں تصدیق شدہ ڈسکاؤنٹ کوڈز اور ون کلک کاپی کی سہولت ہے۔",
+                proj3Desc: "عرب گیمنگ کمیونٹی کے لیے شاہی تھیم پر مبنی دلچسپ مرج پزل گیم، جس میں VIP لیولز اور کسٹم آڈیو شامل ہے۔",
+                btnLaunch: "لائیو ایپ کھولیں",
+                btnPlay: "لائیو گیم کھیلیں",
+                srvLabel: "کاروباری خدمات اور سلوشنز",
+                srvTitle: "اپنی ویب سائٹ یا موبائل ایپ بنوائیں",
+                srvSub: "سعودی عرب، پاکستان اور دنیا بھر کے کاروباروں کے لیے پروفیشنل ویب سائٹس، اینڈرائیڈ ایپس اور فلیٹ مینجمنٹ سسٹمز۔",
+                srvBadge1: "بزنس اسٹارٹر",
+                srv1Title: "بزنس ویب سائٹ ڈیزائن",
+                srv1Desc: "جدید ذاتی یا کمپنی ویب سائٹ، کسٹم ڈومین سیٹ اپ، براہِ راست واٹس ایپ لنک اور انگلش/اردو/عربی سپورٹ کے ساتھ۔",
+                srv1F1: "موبائل اور کمپیوٹر کے لیے شاہانہ ڈیزائن",
+                srv1F2: "براہِ راست واٹس ایپ اور سوشل میڈیا انٹیگریشن",
+                srv1F3: "مفت کلاؤڈ ہوسٹنگ اور SSL سیکیورٹی",
+                srvPopular: "سب سے مقبول",
+                srvBadge2: "اینڈرائیڈ اور ویب",
+                srv2Title: "موبائل ایپ اور PWA ڈویلپمنٹ",
+                srv2Desc: "گوگل پلے اسٹور کے لیے تیار پروگریسو ویب ایپ (PWA) یا گیم، آف لائن سپورٹ، ایڈسینس/ایڈموب اور پرائیویسی پالیسی کے ساتھ۔",
+                srv2F1: "گوگل پلے اسٹور (TWA / APK) کے لیے مکمل تیار",
+                srv2F2: "افلی ایٹ اسٹور، کوپن ہب یا کسٹم موبائل گیم",
+                srv2F3: "ایڈسینس کمائی اور پرائیویسی پالیسی شامل",
+                srvBadge3: "انٹرپرائز",
+                srv3Title: "فلیٹ اور لاجسٹکس ویب سسٹمز",
+                srv3Desc: "سعودی کنٹریکٹرز، بس فلیٹس اور ٹرانسپورٹ ٹیموں کے لیے خصوصی شفٹ اور ڈرائیور مینجمنٹ ڈیش بورڈ۔",
+                srv3F1: "ڈرائیور شفٹ لاگز اور گاڑیوں کا ریکارڈ",
+                srv3F2: "ملٹی لینگویج ڈیش بورڈ (انگلش / عربی / اردو)",
+                srv3F3: "رپورٹس اور مکمل تکنیکی سپورٹ",
+                srvOrderBtn: "واٹس ایپ پر آرڈر دیں",
+                blogLabel: "معلومات اور مضامین",
+                blogTitle: "ٹیک اور لاجسٹکس بصیرت",
+                blogSub: "سعودی میگا پروجیکٹس لاجسٹکس، ویب ایپس اور ڈیجیٹل کاروبار پر مفید مضامین۔",
+                art1Title: "سعودی میگا پروجیکٹس میں ورک فورس ٹرانسپورٹیشن کو جدید بنانا",
+                art1Excerpt: "منظم شفٹ شیڈولنگ، جی پی ایس ویریفکیشن اور ڈیجیٹل ڈرائیور لاگز کس طرح قدیہ جیسے بڑے پروجیکٹس میں حفاظت اور وقت کی پابندی کو بہتر بناتے ہیں۔",
+                art2Title: "چھوٹے کاروباروں کے لیے پروگریسو ویب ایپس (PWAs) کیوں بہترین ہیں؟",
+                art2Excerpt: "جانیں کہ کس طرح ایک ہلکی پھلکی PWA کم لاگت میں موبائل ایپ جیسی رفتار، آف لائن سہولت اور گوگل پلے پبلشنگ فراہم کرتی ہے۔",
+                art3Title: "پردیس میں ملازمت کے ساتھ اپنا ذاتی ٹیک برانڈ کیسے بنائیں؟",
+                art3Excerpt: "مستقل مزاجی، ڈیوٹی کے بعد سافٹ ویئر ڈویلپمنٹ سیکھنے اور سعودی عرب سے حقیقی ڈیجیٹل پروڈکٹس لانچ کرنے کے عملی اسباق۔",
+                readArticle: "مکمل مضمون پڑھیں",
+                closeBtn: "بند کریں",
+                contactBadge: "براہِ راست رابطہ",
+                contactTitle: "واٹس ایپ، ای میل یا سوشل میڈیا پر رابطہ کریں",
+                contactDesc: "ویب سائٹ یا ایپ بنوانے، لاجسٹکس مواقع یا کاروباری مشاورت کے لیے براہِ راست واٹس ایپ 00923413311144 پر پیغام بھیجیں یا ای میل کریں۔",
+                waCardTitle: "براہِ راست واٹس ایپ لائن",
+                copyEmailBtn: "ای میل کاپی کریں",
+                formHeading: "فوری پیغام بھیجیں",
+                formSub: "اپنا پیغام براہِ راست واٹس ایپ (00923413311144) یا ای میل کے ذریعے بھیجیں۔",
+                lblName: "آپ کا نام",
+                lblSubject: "موضوع / سروس",
+                lblMsg: "پیغام",
+                btnSendWa: "واٹس ایپ پر بھیجیں",
+                btnSendEmail: "ای میل بھیجیں",
+                footerPrivacy: "پرائیویسی پالیسی",
+                copyrightText: "© 2026 نیاز اللہ (niazullah.com)۔ جملہ حقوق محفوظ ہیں۔",
+                privTitle: "پرائیویسی پالیسی — niazullah.com",
+                privClose: "سمجھ گیا"
+            }
+        };
+
+        const articlesData = {
+            1: {
+                enTitle: "Modernizing Workforce Transportation in Saudi Mega-Projects",
+                enBody: `
+                    <p>Operating workforce transportation at large-scale developments in Saudi Arabia—such as Six Flags Qiddiya City—requires strict coordination, safety discipline, and real-time visibility.</p>
+                    <p>When hundreds of technicians, engineers, and site staff rely on scheduled buses across multiple shifts, even a 10-minute delay impacts productivity. Digital shift logs, clear route assignments, and bilingual communication tools (English, Arabic, and Urdu) eliminate confusion between dispatchers and drivers.</p>
+                    <p>By combining on-ground logistics experience with lightweight web tools like <strong>Smart Transporter</strong>, fleet supervisors can track attendance, verify vehicle readiness, and maintain high safety standards every day.</p>
+                `,
+                urTitle: "سعودی میگا پروجیکٹس میں ورک فورس ٹرانسپورٹیشن کو جدید بنانا",
+                urBody: `
+                    <p>سعودی عرب کے بڑے ترقیاتی منصوبوں—جیسے سکس فلیگز قدیہ سٹی—میں ورک فورس ٹرانسپورٹیشن کو چلانے کے لیے بہترین کوآرڈینیشن، سیفٹی ڈسپلن اور بروقت معلومات کی ضرورت ہوتی ہے۔</p>
+                    <p>جب سینکڑوں انجینئرز، ٹیکنیشنز اور عملہ مختلف شفٹوں میں بسوں کے ذریعے سفر کرتا ہے، تو چند منٹ کی تاخیر بھی کام کو متاثر کر سکتی ہے۔ ڈیجیٹل شفٹ لاگز، واضح روٹس اور کثیر لسانی (انگلش، عربی، اردو) رابطہ نظام ڈرائیورز اور سپروائزرز کے درمیان ابہام کو ختم کرتا ہے۔</p>
+                    <p>میدانی لاجسٹکس تجربے اور <strong>Smart Transporter</strong> جیسے جدید ویب ٹولز کے امتزاج سے فلیٹ سپروائزرز روزانہ کی بنیاد پر حاضری، گاڑیوں کی فٹنس اور سیفٹی کو یقینی بنا سکتے ہیں۔</p>
+                `
+            },
+            2: {
+                enTitle: "Why Progressive Web Apps (PWAs) Are the Future for Small Businesses",
+                enBody: `
+                    <p>For entrepreneurs and small businesses in Saudi Arabia and Pakistan, building separate native apps for iOS and Android can be expensive and slow to maintain.</p>
+                    <p>A <strong>Progressive Web App (PWA)</strong> solves this challenge by using modern web standards to deliver an app-like experience directly in the browser—and it can also be packaged for the Google Play Store.</p>
+                    <p>Whether launching an e-commerce coupon hub like <strong>KSA Deals</strong> or a customer booking portal, PWAs load instantly on mobile networks, support offline caching, and work seamlessly across all devices.</p>
+                `,
+                urTitle: "چھوٹے کاروباروں کے لیے پروگریسو ویب ایپس (PWAs) کیوں بہترین ہیں؟",
+                urBody: `
+                    <p>سعودی عرب اور پاکستان میں چھوٹے کاروباروں اور نئے انٹرپرینیورز کے لیے اینڈرائیڈ اور آئی فون کے لیے الگ الگ ایپس بنوانا مہنگا اور مشکل ہو سکتا ہے۔</p>
+                    <p><strong>پروگریسو ویب ایپ (PWA)</strong> اس مسئلے کا بہترین حل ہے جو جدید ویب ٹیکنالوجی کے ذریعے براؤزر میں بالکل موبائل ایپ جیسا تجربہ دیتی ہے، اور اسے گوگل پلے اسٹور پر بھی شائع کیا جا سکتا ہے۔</p>
+                    <p>چاہے آپ <strong>KSA Deals</strong> جیسا ای کامرس کوپن پلیٹ فارم بنائیں یا کوئی بزنس پورٹل، PWAs تیز رفتاری سے کھلتی ہیں اور ہر موبائل پر بہترین کام کرتی ہیں۔</p>
+                `
+            },
+            3: {
+                enTitle: "Building a Personal Tech Brand While Working Full-Time Abroad",
+                enBody: `
+                    <p>Working overseas comes with demanding schedules and responsibilities, yet dedicated evening hours can transform your career over time.</p>
+                    <p>By focusing on real problems—such as transport shift tracking, Saudi shopping discounts, and mobile entertainment—anyone can turn practical ideas into live, useful software products.</p>
+                    <p>Establishing a central home at <strong>niazullah.com</strong> brings all projects, client services, and professional credentials under one trusted identity.</p>
+                `,
+                urTitle: "پردیس میں ملازمت کے ساتھ اپنا ذاتی ٹیک برانڈ کیسے بنائیں؟",
+                urBody: `
+                    <p>پردیس میں ملازمت کے ساتھ ذمہ داریاں اور مصروفیات بہت زیادہ ہوتی ہیں، لیکن روزانہ شام کو تھوڑا سا وقت نکال کر آپ اپنے مستقبل کو نئی سمت دے سکتے ہیں۔</p>
+                    <p>حقیقی مسائل—جیسے ٹرانسپورٹ شفٹ ٹریکنگ، سعودی شاپنگ ڈسکاؤنٹس اور موبائل گیمنگ—پر کام کر کے عملی آئیڈیاز کو لائیو سافٹ ویئر پروڈکٹس میں بدلا جا سکتا ہے۔</p>
+                    <p><strong>niazullah.com</strong> جیسا ایک مرکزی پلیٹ فارم آپ کے تمام پروجیکٹس، کلائنٹ سروسز اور پیشہ ورانہ شناخت کو ایک مضبوط برانڈ کے طور پر پیش کرتا ہے۔</p>
+                `
+            }
+        };
+
+        const privacyPolicies = {
+            en: `
+                <p><strong>1. Overview & Commitment:</strong> Welcome to <strong>niazullah.com</strong>, the official portfolio, services, and digital product hub of <strong>Niaz Ullah</strong>. We respect your privacy and are committed to protecting visitor information across our website and connected apps (<em>Smart Transporter</em>, <em>KSA Deals & Coupons</em>, and <em>Kings of Merge</em>).</p>
+                <p><strong>2. Information Collection & Contact Forms:</strong> We do not collect personally identifiable information (PII) without your consent. When you submit an inquiry or service order, your details are formatted directly for your chosen communication app (WhatsApp or Email) and are not sold or shared with unauthorized third parties.</p>
+                <p><strong>3. Google AdSense & Advertising Cookies:</strong> This website uses <strong>Google AdSense</strong> to display relevant advertisements. Third-party vendors, including Google, use cookies (such as the DoubleClick DART cookie) to serve ads based on a user's prior visits to this website or other websites on the Internet. Users may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" class="text-yellow-300 underline">Google Ads Settings</a>.</p>
+                <p><strong>4. External Social & Partner Links:</strong> Our website contains links to external platforms including <strong>WhatsApp</strong>, <strong>LinkedIn</strong>, <strong>Facebook</strong>, <strong>TikTok (@niazajnabi)</strong>, <strong>Instagram (@n1azajnabi)</strong>, <strong>GitHub</strong>, and affiliate stores within <em>KSA Deals</em>, each governed by its own privacy policy.</p>
+                <p><strong>5. Contact Us:</strong> For any questions regarding this Privacy Policy or our digital services, contact Niaz Ullah via WhatsApp at <strong dir="ltr">00923413311144</strong> or email <strong>contact@niazullah.com</strong>.</p>
+            `,
+            ur: `
+                <p><strong>1. تعارف اور عہد:</strong> <strong>niazullah.com</strong> پر خوش آمدید، جو کہ <strong>نیاز اللہ (Niaz Ullah)</strong> کی آفیشل ویب سائٹ، سروسز اور ڈیجیٹل ایپس (<em>Smart Transporter</em>، <em>KSA Deals</em>، اور <em>Kings of Merge</em>) کا مرکز ہے۔ ہم آپ کی پرائیویسی کا مکمل احترام کرتے ہیں۔</p>
+                <p><strong>2. معلومات کا حصول اور رابطہ فارم:</strong> ہماری ویب سائٹ آپ کی اجازت کے بغیر کوئی ذاتی معلومات جمع نہیں کرتی۔ جب آپ رابطہ فارم یا سروس آرڈر بٹن استعمال کرتے ہیں تو آپ کا پیغام براہِ راست آپ کے منتخب کردہ ذریعے (واٹس ایپ یا ای میل) کے ذریعے بھیجا جاتا ہے۔</p>
+                <p><strong>3. گوگل ایڈسینس (Google AdSense) اور کوکیز:</strong> اس ویب سائٹ پر اشتہارات دکھانے کے لیے <strong>Google AdSense</strong> استعمال کیا جاتا ہے۔ گوگل اور تھرڈ پارٹی وینڈرز صارفین کے پچھلے وزٹس کی بنیاد پر اشتہارات دکھانے کے لیے کوکیز (DoubleClick DART cookie) استعمال کرتے ہیں۔ صارفین <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" class="text-yellow-300 underline">Google Ads Settings</a> پر جا کر پرسنلائزڈ اشتہارات کو بند کر سکتے ہیں۔</p>
+                <p><strong>4. سوشل میڈیا اور تھرڈ پارٹی لنکس:</strong> ہماری ویب سائٹ میں <strong>واٹس ایپ</strong>، <strong>لنکڈ اِن</strong>، <strong>فیس بک</strong>، <strong>ٹک ٹاک (<span dir="ltr">@niazajnabi</span>)</strong>، <strong>انسٹاگرام (<span dir="ltr">@n1azajnabi</span>)</strong> اور پارٹنر اسٹورز کے لنکس شامل ہیں جن کی اپنی پرائیویسی پالیسیاں لاگو ہوتی ہیں۔</p>
+                <p><strong>5. رابطہ کی تفصیلات:</strong> پرائیویسی پالیسی یا ہماری خدمات کے حوالے سے کسی بھی سوال کے لیے واٹس ایپ نمبر <strong dir="ltr">00923413311144</strong> یا ای میل <strong>contact@niazullah.com</strong> پر رابطہ کریں۔</p>
+            `
+        };
+
+        let activeLang = 'en';
+
+        function detectSystemLanguage() {
+            const saved = localStorage.getItem('nu_preferred_lang');
+            if (saved === 'ur' || saved === 'en') return saved;
+            const sysLangs = navigator.languages && navigator.languages.length
+                ? navigator.languages
+                : [navigator.language || navigator.userLanguage || 'en'];
+            for (let lang of sysLangs) {
+                if (lang && lang.toLowerCase().startsWith('ur')) return 'ur';
+            }
+            return 'en';
+        }
+
+        function applyLanguage(lang) {
+            activeLang = lang;
+            const htmlEl = document.documentElement;
+            htmlEl.setAttribute('lang', lang);
+            htmlEl.setAttribute('dir', lang === 'ur' ? 'rtl' : 'ltr');
+
+            const toggleText = document.getElementById('langToggleText');
+            if (toggleText) toggleText.textContent = lang === 'ur' ? 'English' : 'اردو';
+
+            const dict = translations[lang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) el.textContent = dict[key];
+            });
+
+            const privacyBody = document.getElementById('privacyBody');
+            if (privacyBody) privacyBody.innerHTML = privacyPolicies[lang];
+        }
+
+        function toggleLanguageManual() {
+            const nextLang = activeLang === 'en' ? 'ur' : 'en';
+            localStorage.setItem('nu_preferred_lang', nextLang);
+            applyLanguage(nextLang);
+        }
+
+        function toggleMobileDrawer() {
+            document.getElementById('mobileDrawer').classList.toggle('hidden');
+        }
+
+        // Order Service Directly via WhatsApp (00923413311144)
+        function orderServiceWhatsApp(serviceName) {
+            const msg = activeLang === 'ur'
+                ? `السلام علیکم نیاز بھائی (niazullah.com)، میں آپ سے "${serviceName}" بنوانے کے بارے میں بات کرنا چاہتا ہوں۔`
+                : `Hello Niaz Ullah (niazullah.com), I would like to inquire about ordering your "${serviceName}" service.`;
+            window.open(`https://wa.me/923413311144?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+        }
+
+        // Article Reader Modal
+        function openArticleModal(id) {
+            const art = articlesData[id];
+            if (!art) return;
+            document.getElementById('articleModalTitle').textContent = activeLang === 'ur' ? art.urTitle : art.enTitle;
+            document.getElementById('articleModalBody').innerHTML = activeLang === 'ur' ? art.urBody : art.enBody;
+            const modal = document.getElementById('articleModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeArticleModal() {
+            const modal = document.getElementById('articleModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Privacy Policy Modal
+        function openPrivacyModal() {
+            const modal = document.getElementById('privacyModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            history.replaceState(null, '', '#privacy');
+        }
+
+        function closePrivacyModal() {
+            const modal = document.getElementById('privacyModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            if (window.location.hash === '#privacy') {
+                history.replaceState(null, '', window.location.pathname);
+            }
+        }
+
+        document.getElementById('privacyModal').addEventListener('click', e => { if (e.target === e.currentTarget) closePrivacyModal(); });
+        document.getElementById('articleModal').addEventListener('click', e => { if (e.target === e.currentTarget) closeArticleModal(); });
+
+        // Copy Email to Clipboard (iFrame Safe)
+        function copyOfficialEmail() {
+            const tempInput = document.createElement('input');
+            tempInput.value = 'contact@niazullah.com';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const notice = document.getElementById('formNotice');
+            notice.textContent = activeLang === 'ur'
+                ? 'ای میل ایڈریس contact@niazullah.com کاپی ہو گیا ہے!'
+                : 'Copied contact@niazullah.com to clipboard!';
+            notice.classList.remove('hidden');
+        }
+
+        // Contact Form: WhatsApp Dispatch
+        function dispatchWhatsApp() {
+            const name = document.getElementById('visitorName').value.trim();
+            const subject = document.getElementById('visitorSubject').value.trim();
+            const msg = document.getElementById('visitorMessage').value.trim();
+            const notice = document.getElementById('formNotice');
+
+            if (!name || !msg) {
+                notice.textContent = activeLang === 'ur'
+                    ? 'براہِ کرم اپنا نام اور پیغام درج کریں۔'
+                    : 'Please enter your name and message first.';
+                notice.classList.remove('hidden');
+                return;
+            }
+
+            const text = `Hello Niaz Ullah (niazullah.com),\n*Name:* ${name}\n*Subject:* ${subject || 'Inquiry'}\n*Message:* ${msg}`;
+            window.open(`https://wa.me/923413311144?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+
+            notice.textContent = activeLang === 'ur'
+                ? 'آپ کا پیغام واٹس ایپ (00923413311144) پر کھول دیا گیا ہے۔'
+                : 'Opening WhatsApp direct chat with 00923413311144...';
+            notice.classList.remove('hidden');
+        }
+
+        // Contact Form: Email Dispatch
+        function dispatchEmail() {
+            const name = document.getElementById('visitorName').value.trim();
+            const subject = document.getElementById('visitorSubject').value.trim();
+            const msg = document.getElementById('visitorMessage').value.trim();
+            const notice = document.getElementById('formNotice');
+
+            if (!name || !msg) {
+                notice.textContent = activeLang === 'ur'
+                    ? 'براہِ کرم اپنا نام اور پیغام درج کریں۔'
+                    : 'Please enter your name and message first.';
+                notice.classList.remove('hidden');
+                return;
+            }
+
+            const mailSub = encodeURIComponent(`[niazullah.com] ${subject || 'Inquiry'} — ${name}`);
+            const mailBody = encodeURIComponent(`Name: ${name}\n\n${msg}\n\n---\nSent via https://niazullah.com`);
+            window.location.href = `mailto:contact@niazullah.com?subject=${mailSub}&body=${mailBody}`;
+
+            notice.textContent = activeLang === 'ur'
+                ? 'ای میل ایپ کھل رہی ہے۔ فوری جواب کے لیے آپ 00923413311144 پر واٹس ایپ بھی کر سکتے ہیں۔'
+                : 'Opening Email app... For instant reply, you can also WhatsApp 00923413311144.';
+            notice.classList.remove('hidden');
+        }
+
+        // Gold Ambient Particles
+        function initGoldParticles() {
+            const canvas = document.getElementById('goldCanvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            const count = Math.min(40, Math.floor(window.innerWidth / 32));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    r: Math.random() * 1.7 + 0.5,
+                    vx: (Math.random() - 0.5) * 0.25,
+                    vy: (Math.random() - 0.5) * 0.25,
+                    alpha: Math.random() * 0.5 + 0.15
+                });
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0) p.x = canvas.width;
+                    if (p.x > canvas.width) p.x = 0;
+                    if (p.y < 0) p.y = canvas.height;
+                    if (p.y > canvas.height) p.y = 0;
+
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(250, 204, 21, ${p.alpha})`;
+                    ctx.fill();
+                });
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        function initReveal() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('active');
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            applyLanguage(detectSystemLanguage());
+            initGoldParticles();
+            initReveal();
+            if (window.location.hash === '#privacy') openPrivacyModal();
+        });
+    </script>
+</body>
+</html>
+```
