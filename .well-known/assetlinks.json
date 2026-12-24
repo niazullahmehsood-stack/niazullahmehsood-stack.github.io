@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.niazullahmehsood_stack.twa",
+      "sha256_cert_fingerprints": [
+        "67:F8:E1:C0:CE:E3:2D:1E:9C:67:0D:0F:72:69:A9:78:26:48:91:82:EC:49:45:7A:38:07:AE:D7:51:28:96:74",
+        "75:46:63:E1:A4:C3:9B:02:DD:DF:CA:FF:53:37:4B:BF:E3:1D:AB:F9:8D:52:A5:05:EC:97:05:7D:A5:1A:C5:BC",
+        "92:A4:4E:05:83:83:23:07:FC:DB:B8:5E:CB:EA:B0:14:35:71:4F:C6:7A:3E:7A:31:1D:78:C5:F4:F0:F7:5D:7E"
+      ]
+    }
+  }
+]
